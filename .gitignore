@@ -1,0 +1,3 @@
+# Python cache (deploy_to_gdrive.py 실행 시 생성)
+__pycache__/
+*.py[cod]
